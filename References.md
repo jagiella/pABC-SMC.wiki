@@ -1,2 +1,2 @@
-If you use the data or software in a publication, please cite one of the following manuscripts:
+If you use the data or software in a publication, please cite one of the following manuscript:
 * N. Jagiella, B. Müller, M. Müller, I. E. Vignon-Clementel and D. Drasdo. [Inferring growth control mechanisms in growing multi-cellular spheroids of NSCLC cells from spatial-temporal image data](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004412). _PLoS Computational Biology_, 12(2):e1004412, 2016.
